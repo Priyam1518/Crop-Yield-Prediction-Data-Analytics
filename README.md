@@ -83,7 +83,7 @@ This dashboard provides an overall summary of agricultural production, including
 - Yearly Production Trend
 - State-wise Production Map
 
-![Agriculture Overview Dashboard](Screenshots/Dashboard_Page1.png)
+![Agriculture Overview](Agriculture%20Overview.PNG)
 
 ### 🌱 Dashboard 2 – Crop & Environmental Analysis
 
