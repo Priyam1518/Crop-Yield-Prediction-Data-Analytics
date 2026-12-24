@@ -1,4 +1,5 @@
-# 🥀🌱 Crop Yield Prediction Using Data Analytics
+# <img width="736" height="1104" alt="image" src="https://github.com/user-attachments/assets/94931ce7-4d35-4e94-a618-45ff05387586" />
+ Crop Yield Prediction Using Data Analytics
 
 **An Agricultural Data Analysis Project Using MySQL and Microsoft Power BI**
 
