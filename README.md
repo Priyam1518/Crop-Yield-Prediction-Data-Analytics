@@ -1,8 +1,9 @@
-#🌱 Crop Yield Prediction Using Data Analytics
+# 🌾 Crop Yield Prediction Using Data Analytics
 
 **An Agricultural Data Analysis Project Using MySQL and Microsoft Power BI**
 
 ## 👩‍💻 Presented By
+
 **PRIYA M**
 
 ---
@@ -17,7 +18,58 @@ MySQL is used for data storage, data preparation, and SQL-based analysis, while 
 
 The main goal is to transform raw agricultural data into meaningful insights that can help users understand crop production patterns and agricultural trends.
 
-## 🎯 2. Project Objectives
+## 🔄 2. Project Workflow
+
+The following workflow illustrates the process of transforming raw agricultural data into meaningful insights using MySQL and Power BI.
+
+```mermaid
+flowchart TD
+    A["Agricultural Dataset<br/>yeild_dataset.csv"] --> B["Data Inspection<br/>11 Columns"]
+    
+    B --> C["Data Preparation"]
+    
+    C --> D["MySQL Database"]
+    C --> E["Power BI Power Query"]
+    
+    D --> F["SQL Data Cleaning<br/>and Analysis"]
+    E --> G["Data Transformation<br/>and Preparation"]
+    
+    F --> H["Cleaned and Validated Data"]
+    G --> H
+    
+    H --> I["Exploratory Data Analysis"]
+    
+    I --> J["Power BI Dashboard Development"]
+    
+    J --> K["Page 1<br/>Agriculture Overview"]
+    J --> L["Page 2<br/>Crop and Environmental Analysis"]
+    J --> M["Page 3<br/>State and District Analysis"]
+    
+    K --> N["Agricultural Insights"]
+    L --> N
+    M --> N
+    
+    style A fill:#DFF2E1,stroke:#21864A,color:#14532D
+    style B fill:#E8F1FA,stroke:#318CE7,color:#123B65
+    style D fill:#DCEBFA,stroke:#318CE7,color:#123B65
+    style E fill:#DCEBFA,stroke:#318CE7,color:#123B65
+    style J fill:#FFF0D6,stroke:#F39C12,color:#704000
+    style N fill:#E5F1E8,stroke:#21864A,color:#14532D
+```
+
+### Workflow Explanation
+
+1. **Dataset Collection:** Start with the agricultural dataset in CSV format.
+2. **Data Inspection:** Examine the dataset structure, columns, and data quality.
+3. **Data Preparation:** Prepare the dataset for database storage and reporting.
+4. **MySQL Database:** Store the dataset and perform SQL-based data cleaning and analysis.
+5. **Power Query:** Transform and prepare data in Power BI.
+6. **Data Validation:** Check the prepared data before analysis.
+7. **Exploratory Data Analysis:** Analyze production, yield, rainfall, soil, and seasonal patterns.
+8. **Dashboard Development:** Build three interactive Power BI dashboard pages.
+9. **Agricultural Insights:** Present findings through visual reports.
+
+## 🎯 3. Project Objectives
 
 - Analyze agricultural crop production across different Indian states and districts.
 - Identify crop-wise production patterns.
@@ -29,7 +81,7 @@ The main goal is to transform raw agricultural data into meaningful insights tha
 - Develop interactive dashboards using Power BI.
 - Perform data cleaning and SQL-based analysis using MySQL.
 
-## 🛠️ 3. Technologies Used
+## 🛠️ 4. Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -39,7 +91,7 @@ The main goal is to transform raw agricultural data into meaningful insights tha
 | Microsoft Excel | Dataset inspection and preparation |
 | CSV | Dataset storage and transfer |
 
-## 📊 4. Dataset Description
+## 📊 5. Dataset Description
 
 The project uses an agricultural dataset containing 11 columns related to crop production, geographical information, weather conditions, and soil characteristics.
 
@@ -63,7 +115,7 @@ The project uses an agricultural dataset containing 11 columns related to crop p
 
 **Dataset filename:** `yeild_dataset.csv`
 
-## 🧹 5. Data Cleaning and Preparation
+## 🧹 6. Data Cleaning and Preparation
 
 Data preparation is an important stage of this project because raw datasets may contain missing values, duplicate records, inconsistent text values, and incorrect data formats.
 
@@ -79,7 +131,7 @@ The following cleaning activities are planned as part of the workflow:
 
 **Tools:** MySQL and Power Query in Power BI.
 
-## 🗄️ 6. MySQL – Database Management and Analysis
+## 🗄️ 7. MySQL – Database Management and Analysis
 
 MySQL is used to store and analyze the agricultural dataset.
 
@@ -104,7 +156,7 @@ The following SQL operations are included in the project workflow:
 9. State-wise and district-wise production analysis.
 10. Rainfall and crop yield analysis.
 
-## 📈 7. Power BI Dashboard Development
+## 📈 8. Power BI Dashboard Development
 
 An interactive Power BI report is developed with three dashboard pages.
 
@@ -112,7 +164,8 @@ An interactive Power BI report is developed with three dashboard pages.
 
 **Purpose:** Provides an overall summary of agricultural production.
 
-Visualizations:
+**Visualizations:**
+
 - Total Production KPI
 - Average Crop Yield KPI
 - Total Farm Area KPI
@@ -122,7 +175,8 @@ Visualizations:
 - Season-wise Production
 - State-wise Production Map
 
-Slicers:
+**Slicers:**
+
 - Crop
 - State Name
 - Crop Year
@@ -132,13 +186,15 @@ Slicers:
 
 **Purpose:** Examines crop production and environmental factors.
 
-Visualizations:
+**Visualizations:**
+
 - Rainfall vs Crop Yield Scatter Chart
 - Season-wise Production
 - Average Yield by Crop
 - Soil-wise Production
 
-Slicers:
+**Slicers:**
+
 - Crop
 - Crop Year
 
@@ -146,17 +202,19 @@ Slicers:
 
 **Purpose:** Compares agricultural performance across geographical regions.
 
-Visualizations:
+**Visualizations:**
+
 - State-wise Crop Production
 - Top 10 Districts by Production
 - Crop Production by State
 - Average Crop Yield by State
 
-Slicers:
+**Slicers:**
+
 - State Name
 - Crop Year
 
-## 🔍 8. Key Analysis Questions
+## 🔍 9. Key Analysis Questions
 
 This project aims to answer the following questions:
 
@@ -171,7 +229,7 @@ This project aims to answer the following questions:
 9. Which states have higher average crop yields?
 10. What patterns can be identified in agricultural production?
 
-## 📂 9. Project Folder Structure
+## 📂 10. Project Folder Structure
 
 ```text
 Crop-Yield-Prediction-Data-Analytics/
@@ -193,9 +251,10 @@ Crop-Yield-Prediction-Data-Analytics/
 └── README.md
 ```
 
-## ⚙️ 10. How to Access the Project
+## ⚙️ 11. How to Access the Project
 
 ### Requirements
+
 - MySQL Workbench
 - Microsoft Power BI Desktop
 - Microsoft Excel (optional)
@@ -211,7 +270,7 @@ Crop-Yield-Prediction-Data-Analytics/
 7. If necessary, update the data source connection.
 8. Refresh the report to view the dashboards.
 
-## 🚀 11. Future Enhancements
+## 🚀 12. Future Enhancements
 
 - Develop machine learning models for crop yield prediction.
 - Compare different machine learning algorithms.
@@ -220,7 +279,7 @@ Crop-Yield-Prediction-Data-Analytics/
 - Build predictive analytics dashboards.
 - Explore recommendations for agricultural planning.
 
-## 🎓 12. Learning Outcomes
+## 🎓 13. Learning Outcomes
 
 Through this project, the following skills are demonstrated:
 
@@ -232,13 +291,16 @@ Through this project, the following skills are demonstrated:
 - Data visualization.
 - Analytical thinking and interpretation.
 
-## 👩‍💻 13. Author
+## 👩‍💻 14. Author
 
 **PRIYA M**
 
-Project: Crop Yield Prediction Using Data Analytics
+**Project:** Crop Yield Prediction Using Data Analytics
 
-Technologies: MySQL | Power BI | SQL | Excel
+**Technologies:** MySQL | Power BI | SQL | Excel
+
+**GitHub:** [Priya M](https://github.com/Priyam1518)
+
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository.
