@@ -1,4 +1,4 @@
-# 🌾 Crop Yield Prediction Using Data Analytics
+# 🥀🌱 Crop Yield Prediction Using Data Analytics
 
 **An Agricultural Data Analysis Project Using MySQL and Microsoft Power BI**
 
