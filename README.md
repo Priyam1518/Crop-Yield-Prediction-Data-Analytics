@@ -95,7 +95,6 @@ This dashboard analyzes the relationship between crop yield, rainfall, soil type
 - Average Yield by Crop
 - Season-wise Production
 
-![Crop and Environmental Analysis Dashboard](Crop & Environmental analysis.png)
 
 ### 📍 Dashboard 3 – State & District Analysis
 
@@ -107,7 +106,6 @@ This dashboard compares crop production and average crop yield across different 
 - Average Crop Yield by State
 - Crop Production by State
 
-![State and District Analysis Dashboard](Screenshots/Dashboard_Page3.png)
 
 **Dashboard Technology:** Microsoft Power BI
 
