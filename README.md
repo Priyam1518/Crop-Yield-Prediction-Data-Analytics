@@ -239,9 +239,6 @@ Through this project, the following skills are demonstrated:
 Project: Crop Yield Prediction Using Data Analytics
 
 Technologies: MySQL | Power BI | SQL | Excel
-
-GitHub: https://github.com/Priyam1518
-
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository.
