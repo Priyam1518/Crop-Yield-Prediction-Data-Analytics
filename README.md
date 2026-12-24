@@ -16,7 +16,9 @@ The project focuses on analyzing crop production across different states, distri
 
 MySQL is used for data storage, data preparation, and SQL-based analysis, while Microsoft Power BI is used to create interactive dashboards and visual reports.
 
-The main goal is to transform raw agricultural data into meaningful insights that can help users understand crop production patterns and agricultural trends.
+The main goal is to transform raw agricultural data into meaningful insights that help users understand crop production patterns and agricultural trends.
+
+---
 
 ## 🔄 2. Project Workflow
 
@@ -25,30 +27,22 @@ The following workflow illustrates the process of transforming raw agricultural 
 ```mermaid
 flowchart TD
     A["Agricultural Dataset<br/>yeild_dataset.csv"] --> B["Data Inspection<br/>11 Columns"]
-    
     B --> C["Data Preparation"]
-    
     C --> D["MySQL Database"]
     C --> E["Power BI Power Query"]
-    
     D --> F["SQL Data Cleaning<br/>and Analysis"]
     E --> G["Data Transformation<br/>and Preparation"]
-    
     F --> H["Cleaned and Validated Data"]
     G --> H
-    
     H --> I["Exploratory Data Analysis"]
-    
     I --> J["Power BI Dashboard Development"]
-    
     J --> K["Page 1<br/>Agriculture Overview"]
     J --> L["Page 2<br/>Crop and Environmental Analysis"]
     J --> M["Page 3<br/>State and District Analysis"]
-    
     K --> N["Agricultural Insights"]
     L --> N
     M --> N
-    
+
     style A fill:#DFF2E1,stroke:#21864A,color:#14532D
     style B fill:#E8F1FA,stroke:#318CE7,color:#123B65
     style D fill:#DCEBFA,stroke:#318CE7,color:#123B65
@@ -62,14 +56,66 @@ flowchart TD
 1. **Dataset Collection:** Start with the agricultural dataset in CSV format.
 2. **Data Inspection:** Examine the dataset structure, columns, and data quality.
 3. **Data Preparation:** Prepare the dataset for database storage and reporting.
-4. **MySQL Database:** Store the dataset and perform SQL-based data cleaning and analysis.
+4. **MySQL Database:** Store the dataset and perform SQL-based cleaning and analysis.
 5. **Power Query:** Transform and prepare data in Power BI.
 6. **Data Validation:** Check the prepared data before analysis.
 7. **Exploratory Data Analysis:** Analyze production, yield, rainfall, soil, and seasonal patterns.
 8. **Dashboard Development:** Build three interactive Power BI dashboard pages.
 9. **Agricultural Insights:** Present findings through visual reports.
 
-## 🎯 3. Project Objectives
+---
+
+## 🖥️ 3. Power BI Dashboard Preview
+
+The project includes three interactive dashboard pages developed using Microsoft Power BI. These dashboards provide insights into agricultural production, crop yield, environmental factors, and geographical performance.
+
+### 📊 Dashboard 1 – Agriculture Overview
+
+This dashboard provides an overall summary of agricultural production, including total production, average crop yield, total farm area, and total records.
+
+**Key Visualizations:**
+- Total Production
+- Average Crop Yield
+- Total Farm Area
+- Total Records
+- Crop-wise Production
+- Season-wise Production
+- Yearly Production Trend
+- State-wise Production Map
+
+![Agriculture Overview Dashboard](Screenshots/Dashboard_Page1.png)
+
+### 🌱 Dashboard 2 – Crop & Environmental Analysis
+
+This dashboard analyzes the relationship between crop yield, rainfall, soil types, and agricultural seasons.
+
+**Key Visualizations:**
+- Rainfall vs Crop Yield
+- Soil-wise Production
+- Average Yield by Crop
+- Season-wise Production
+
+![Crop and Environmental Analysis Dashboard](Screenshots/Dashboard_Page2.png)
+
+### 📍 Dashboard 3 – State & District Analysis
+
+This dashboard compares crop production and average crop yield across different states and districts.
+
+**Key Visualizations:**
+- State-wise Crop Production
+- Top 10 Districts by Production
+- Average Crop Yield by State
+- Crop Production by State
+
+![State and District Analysis Dashboard](Screenshots/Dashboard_Page3.png)
+
+**Dashboard Technology:** Microsoft Power BI
+
+**Report Format:** `.pbix`
+
+---
+
+## 🎯 4. Project Objectives
 
 - Analyze agricultural crop production across different Indian states and districts.
 - Identify crop-wise production patterns.
@@ -81,7 +127,9 @@ flowchart TD
 - Develop interactive dashboards using Power BI.
 - Perform data cleaning and SQL-based analysis using MySQL.
 
-## 🛠️ 4. Technologies Used
+---
+
+## 🛠️ 5. Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -91,7 +139,9 @@ flowchart TD
 | Microsoft Excel | Dataset inspection and preparation |
 | CSV | Dataset storage and transfer |
 
-## 📊 5. Dataset Description
+---
+
+## 📊 6. Dataset Description
 
 The project uses an agricultural dataset containing 11 columns related to crop production, geographical information, weather conditions, and soil characteristics.
 
@@ -115,11 +165,13 @@ The project uses an agricultural dataset containing 11 columns related to crop p
 
 **Dataset filename:** `yeild_dataset.csv`
 
-## 🧹 6. Data Cleaning and Preparation
+---
+
+## 🧹 7. Data Cleaning and Preparation
 
 Data preparation is an important stage of this project because raw datasets may contain missing values, duplicate records, inconsistent text values, and incorrect data formats.
 
-The following cleaning activities are planned as part of the workflow:
+The following cleaning activities are included in the project workflow:
 
 - Check for missing and NULL values.
 - Identify duplicate records.
@@ -131,7 +183,9 @@ The following cleaning activities are planned as part of the workflow:
 
 **Tools:** MySQL and Power Query in Power BI.
 
-## 🗄️ 7. MySQL – Database Management and Analysis
+---
+
+## 🗄️ 8. MySQL – Database Management and Analysis
 
 MySQL is used to store and analyze the agricultural dataset.
 
@@ -156,7 +210,9 @@ The following SQL operations are included in the project workflow:
 9. State-wise and district-wise production analysis.
 10. Rainfall and crop yield analysis.
 
-## 📈 8. Power BI Dashboard Development
+---
+
+## 📈 9. Power BI Dashboard Development
 
 An interactive Power BI report is developed with three dashboard pages.
 
@@ -165,7 +221,6 @@ An interactive Power BI report is developed with three dashboard pages.
 **Purpose:** Provides an overall summary of agricultural production.
 
 **Visualizations:**
-
 - Total Production KPI
 - Average Crop Yield KPI
 - Total Farm Area KPI
@@ -176,10 +231,9 @@ An interactive Power BI report is developed with three dashboard pages.
 - State-wise Production Map
 
 **Slicers:**
-
 - Crop
-- State Name
-- Crop Year
+- State_Name
+- Crop_Year
 - Season
 
 ### Page 2 – Crop & Environmental Analysis
@@ -187,34 +241,32 @@ An interactive Power BI report is developed with three dashboard pages.
 **Purpose:** Examines crop production and environmental factors.
 
 **Visualizations:**
-
 - Rainfall vs Crop Yield Scatter Chart
 - Season-wise Production
 - Average Yield by Crop
 - Soil-wise Production
 
 **Slicers:**
-
 - Crop
-- Crop Year
+- Crop_Year
 
 ### Page 3 – State & District Analysis
 
 **Purpose:** Compares agricultural performance across geographical regions.
 
 **Visualizations:**
-
 - State-wise Crop Production
 - Top 10 Districts by Production
 - Crop Production by State
 - Average Crop Yield by State
 
 **Slicers:**
+- State_Name
+- Crop_Year
 
-- State Name
-- Crop Year
+---
 
-## 🔍 9. Key Analysis Questions
+## 🔍 10. Key Analysis Questions
 
 This project aims to answer the following questions:
 
@@ -229,7 +281,9 @@ This project aims to answer the following questions:
 9. Which states have higher average crop yields?
 10. What patterns can be identified in agricultural production?
 
-## 📂 10. Project Folder Structure
+---
+
+## 📂 11. Project Folder Structure
 
 ```text
 Crop-Yield-Prediction-Data-Analytics/
@@ -251,7 +305,9 @@ Crop-Yield-Prediction-Data-Analytics/
 └── README.md
 ```
 
-## ⚙️ 11. How to Access the Project
+---
+
+## ⚙️ 12. How to Access the Project
 
 ### Requirements
 
@@ -270,7 +326,9 @@ Crop-Yield-Prediction-Data-Analytics/
 7. If necessary, update the data source connection.
 8. Refresh the report to view the dashboards.
 
-## 🚀 12. Future Enhancements
+---
+
+## 🚀 13. Future Enhancements
 
 - Develop machine learning models for crop yield prediction.
 - Compare different machine learning algorithms.
@@ -279,7 +337,9 @@ Crop-Yield-Prediction-Data-Analytics/
 - Build predictive analytics dashboards.
 - Explore recommendations for agricultural planning.
 
-## 🎓 13. Learning Outcomes
+---
+
+## 🎓 14. Learning Outcomes
 
 Through this project, the following skills are demonstrated:
 
@@ -291,7 +351,9 @@ Through this project, the following skills are demonstrated:
 - Data visualization.
 - Analytical thinking and interpretation.
 
-## 👩‍💻 14. Author
+---
+
+## 👩‍💻 15. Author
 
 **PRIYA M**
 
