@@ -95,7 +95,7 @@ This dashboard analyzes the relationship between crop yield, rainfall, soil type
 - Average Yield by Crop
 - Season-wise Production
 
-![Crop and Environmental Analysis](Crop%20%26%20Environmental%20Analysis.PNG)
+![Crop and Environmental Analysis](Crop%20%26%20Environmental%20analysis.png)
 
 ### 📍 Dashboard 3 – State & District Analysis
 
